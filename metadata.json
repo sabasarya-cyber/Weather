@@ -1,0 +1,6 @@
+{
+  "name": "کەشی کوردستان",
+  "description": "کەشوهەوای ڕاستەوخۆ، زانیاری گشتی، گەشتیاری و ناساندنی شوێنە دیارەکانی شارەکانی کوردستانی گەورە",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
